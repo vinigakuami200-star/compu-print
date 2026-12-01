@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071b38">\n<meta name="description" content="COMPUPrint — computers, laptops, printers, networking and IT solutions in Ghana.">
+<title>COMPUPrint | IT Products & Solutions</title>
+<style>
+:root{--navy:#071b38;--blue:#1769e8;--cyan:#39c4ef;--ink:#13243a;--muted:#627188;--bg:#f4f7fb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 18px #061a3210}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center}.brand img{display:block;width:220px;height:auto;max-height:58px}
+nav{display:flex;gap:25px;font-weight:650;font-size:14px;color:#40516a}nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;padding:13px 20px;border-radius:9px;font-weight:750;border:0;cursor:pointer}.btn:hover{background:#0d55c5}.btn.light{background:#fff;color:var(--navy)}.btn.outline{background:transparent;border:1px solid #ffffff80;color:#fff}
+.hero{background:radial-gradient(circle at 80% 30%,#145bb5 0,#0b2c58 36%,#071b38 75%);color:#fff;padding:92px 0 86px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{color:#74d7ff;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-2px;margin:16px 0}.hero p{font-size:18px;color:#d5e3f4;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-art{min-height:300px;display:grid;place-items:center;position:relative}.orb{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#43d0ff,#1769e8 55%,#102e60);box-shadow:0 25px 90px #0006;display:grid;place-items:center;font-size:100px}.floating{position:absolute;background:#fff;color:var(--navy);padding:12px 16px;border-radius:12px;font-weight:800;box-shadow:0 12px 35px #0003}.f1{top:20px;left:0}.f2{bottom:25px;right:0}
+.trust{background:#fff;padding:20px 0;border-bottom:1px solid #e7edf5}.trust-row{display:flex;justify-content:space-around;gap:15px;flex-wrap:wrap;color:#52637a;font-weight:700;font-size:14px}
+section{padding:74px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:34px;letter-spacing:-1px;margin:8px 0}.section-head p{color:var(--muted);margin:0}.tag{color:var(--blue);font-size:12px;text-transform:uppercase;letter-spacing:1.8px;font-weight:850}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid #e7edf5;border-radius:16px;padding:25px;box-shadow:0 8px 25px #0c2b5010;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #0c2b5018}.symbol{width:56px;height:56px;border-radius:14px;background:#eaf2ff;display:grid;place-items:center;font-size:28px;margin-bottom:16px}.card h3{margin:0 0 7px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0 0 18px}.card a{font-size:14px;font-weight:800;color:var(--blue)}
+.about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#0a2a54,#1769e8);color:white;border-radius:22px;padding:38px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}.about-panel strong{font-size:32px;line-height:1.2}.about-copy h2{font-size:34px;line-height:1.2;letter-spacing:-1px}.about-copy p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.checks span{font-weight:700;font-size:14px}.checks span:before{content:"✓";color:var(--blue);margin-right:8px}
+.cta{background:var(--navy);color:white;text-align:center;padding:65px 0}.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:#c5d4e8;margin:0 0 24px}
+footer{background:#041329;color:#c5d4e8;padding:32px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot .brand{color:white}.small{font-size:13px;color:#9fb1c8}
+.wa-float{position:fixed;right:20px;bottom:20px;background:#16a765;color:white;border-radius:50px;padding:14px 19px;font-weight:850;box-shadow:0 8px 25px #0003;z-index:8}
+@media(max-width:800px){nav{display:none}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:260px}.cards{grid-template-columns:repeat(2,1fr)}section{padding:58px 0}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.hero h1{font-size:42px}.hero p{font-size:16px}.trust-row{justify-content:flex-start}.checks{grid-template-columns:1fr}.nav{height:66px}}
+
+/* Product catalogue refresh */
+.product-card{background:#fff;border:1px solid #e5ebf3;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px #0c2b500d;transition:transform .22s,box-shadow .22s}
+.product-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #0c2b501a}
+.product-photo{height:205px;background:#edf3fa;overflow:hidden;position:relative}
+.product-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.product-card:hover .product-photo img{transform:scale(1.045)}
+.product-info{padding:21px 22px 23px}
+.product-info h3{font-size:19px;margin:0 0 7px;color:var(--navy)}
+.product-info p{color:var(--muted);font-size:14px;margin:0 0 17px;min-height:44px}
+.product-info a{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:800;color:var(--blue)}
+.product-label{position:absolute;left:14px;top:14px;background:#fff;color:var(--navy);padding:6px 10px;border-radius:30px;font-size:11px;font-weight:800;box-shadow:0 3px 12px #0001}
+.catalog-note{margin-top:27px;text-align:center;color:var(--muted);font-size:14px}
+.hero-photo{width:100%;max-width:470px;height:340px;object-fit:cover;border-radius:26px;border:7px solid #ffffff20;box-shadow:0 25px 70px #0005}
+.hero-art:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#39c4ef25;filter:blur(12px)}
+@media(max-width:800px){.product-photo{height:190px}.hero-photo{height:280px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#" aria-label="COMPUPrint home"><img src="compuprint-logo.webp" alt="COMPUPrint — IT Solutions, Sales and Support"></a><nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Chat on WhatsApp</a></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Technology made simple</div><h1>Your trusted partner for IT products & solutions.</h1><p>From laptops and desktop computers to printers, networking equipment and IT accessories — get the technology you need from COMPUPrint.</p><div class="actions"><a class="btn" href="#products">Explore Products</a><a class="btn outline" href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20need%20a%20quotation.">Request a Quote</a></div></div><div class="hero-art"><img class="hero-photo" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1000&q=85" alt="Laptop and modern computer workspace"><div class="floating f1">Smart technology</div><div class="floating f2">Business IT solutions</div></div></div></section>
+<div class="trust"><div class="wrap trust-row"><span>✓ Quality IT products</span><span>✓ Friendly support</span><span>✓ Business & personal solutions</span><span>✓ Easy WhatsApp enquiries</span></div></div>
+<section id="products"><div class="wrap"><div class="section-head"><div class="tag">What we offer</div><h2>Technology for every need</h2><p>Shop computers, printing solutions, networking equipment and essential accessories. Contact us for current prices, stock and recommendations.</p></div><div class="cards">
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=82" alt="Laptop computer"><span class="product-label">Computing</span></div><div class="product-info"><h3>Laptops & Notebooks</h3><p>Reliable laptops for students, professionals and growing businesses.</p><a href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20am%20interested%20in%20laptops.">Enquire on WhatsApp <span>→</span></a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=900&q=82" alt="Desktop computer setup"><span class="product-label">Office & Home</span></div><div class="product-info"><h3>Desktop Computers</h3><p>Desktop PCs and workstations for home, office and enterprise use.</p><a href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20am%20interested%20in%20desktop%20computers.">Enquire on WhatsApp <span>→</span></a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=82" alt="Office printer"><span class="product-label">Printing</span></div><div class="product-info"><h3>Printers & Scanners</h3><p>Printing and document solutions for offices, schools and homes.</p><a href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20am%20interested%20in%20printers.">Enquire on WhatsApp <span>→</span></a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=82" alt="Networking equipment" onerror="this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=82'"><span class="product-label">Connectivity</span></div><div class="product-info"><h3>Networking Equipment</h3><p>Routers, switches, Wi-Fi devices and connectivity essentials.</p><a href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20am%20interested%20in%20networking%20equipment.">Enquire on WhatsApp <span>→</span></a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=82" alt="Computer keyboard and accessories"><span class="product-label">Essentials</span></div><div class="product-info"><h3>IT Accessories</h3><p>Keyboards, mice, storage, cables, monitors and other accessories.</p><a href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20am%20interested%20in%20IT%20accessories.">Enquire on WhatsApp <span>→</span></a></div></article>
+<article class="product-card"><div class="product-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=82" alt="IT technician working on computer"><span class="product-label">Expert Help</span></div><div class="product-info"><h3>IT Services & Support</h3><p>Get in touch about IT setup, troubleshooting and technical support.</p><a href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20need%20IT%20services%20or%20support.">Enquire on WhatsApp <span>→</span></a></div></article>
+</div><p class="catalog-note">Need a specific brand or model? Message us for availability, current prices and a personalised quotation.</p></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-panel"><div class="eyebrow">COMPUPrint</div><strong>Connecting you to the right technology.</strong><div>Computers • Printing • Networking • IT support</div></div><div class="about-copy"><div class="tag">About COMPUPrint</div><h2>IT products and solutions, all in one place.</h2><p>COMPUPrint helps individuals and businesses find the technology products they need. Whether you are equipping an office, upgrading your computer or looking for reliable accessories, our team is ready to help you choose.</p><div class="checks"><span>Product enquiries</span><span>Personalised recommendations</span><span>Business quotations</span><span>WhatsApp assistance</span></div></div></div></section>
+<section class="cta" id="contact"><div class="wrap"><div class="eyebrow">Let's get connected</div><h2>Looking for an IT product?</h2><p>Tell us what you need. We'll help you with product details, availability and a quote.</p><a class="btn" href="https://wa.me/233203703555?text=Hello%20COMPUPrint%2C%20I%20would%20like%20to%20make%20an%20enquiry.">Message COMPUPrint on WhatsApp</a><p class="small" style="margin-top:18px">WhatsApp: 020 370 3555</p>
+<div class="contact-details" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:22px">
+  <a class="btn light" href="tel:+233203703555">Call: 020 370 3555</a>
+  <a class="btn light" href="mailto:info@compu-print.com">Email: info@compu-print.com</a>
+  <a class="btn light" href="https://maps.app.goo.gl/JsSwH6GAyx2duQjp9?g_st=iw" target="_blank" rel="noopener">Find our location</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="brand" href="#" aria-label="COMPUPrint home"><img src="compuprint-logo.webp" alt="COMPUPrint — IT Solutions, Sales and Support"></a><div class="small">Your trusted partner for IT products & solutions.</div></div><div class="small">© 2026 COMPUPrint. All rights reserved.</div></div>
+<p class="small">Call: <a href="tel:+233203703555">020 370 3555</a> ·
+<a href="mailto:info@compu-print.com">info@compu-print.com</a> ·
+<a href="https://maps.app.goo.gl/JsSwH6GAyx2duQjp9?g_st=iw" target="_blank" rel="noopener">Google Maps location</a></p>
+</footer>
+<a class="wa-float" href="https://wa.me/233203703555?text=Hello%20COMPUPrint">WhatsApp Us</a>
+</body></html>
